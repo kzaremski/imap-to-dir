@@ -1,0 +1,16 @@
+[DEFAULT]
+# IMAP server settings
+server = imap.example.com
+port = 993
+use_ssl = true
+
+# Account credentials
+username = your-email@example.com
+password = your-password-here
+
+# Output settings
+output_dir = ./output
+
+# Retry settings
+max_retries = 3
+retry_delay = 2.0

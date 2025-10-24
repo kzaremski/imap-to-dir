@@ -189,3 +189,4 @@ Temporary Items
 
 config.ini
 output
+.download_state.json
